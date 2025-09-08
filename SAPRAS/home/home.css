@@ -1,0 +1,224 @@
+/* Reset & Font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1976d2;
+    padding: 10px 20px;
+    color: #fff;
+}
+.navbar .logo {
+    font-size: 20px;
+    font-weight: 100;
+}
+.navbar ul {
+    display: flex;
+    list-style: none;
+}
+.navbar ul li {
+    margin-left: 20px;
+}
+.navbar ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+}
+.login-btn {
+    background-color: 1976d2;
+    color: #1976d2;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+.logo-container {
+    display: flex;
+    gap: 20px;
+}
+
+.logo {
+    height: 50px;
+    width: auto;
+}
+
+/* Section Selamat Datang */
+/* Section Selamat Datang */
+.welcome-section {
+    background: url('background.jpg') no-repeat center center/cover;
+    height: 400px;
+    display: flex;              /* tambahkan flexbox */
+    justify-content: flex-start; /* posisi ke kiri */
+    align-items: center;        /* posisi vertikal tengah */
+    padding-left: 60px;         /* jarak dari sisi kiri */
+    padding-top: 20px;          /* jarak dari navbar */
+}
+
+.welcome-box {
+    background-color: #187bff; /* Warna biru */
+    color: white;
+    padding: 30px;
+    width: 400px;
+    border-radius: 8px;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2); /* biar lebih modern */
+}
+
+.welcome-box h1 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.welcome-box .subtitle {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.welcome-box .institution {
+    font-weight: bold;
+}
+
+
+/* Visi & Misi */
+.visi-misi {
+    padding: 50px 20px;
+    text-align: center;
+    background: linear-gradient(180deg, #74b9ff, #dfe6e9);
+}
+.visi-misi h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+.visi, .misi {
+    margin-top: 20px;
+}
+.misi ul {
+    list-style: disc;
+    text-align: left;
+    margin: 10px auto;
+    max-width: 600px;
+}
+
+/* Dashboard */
+.dashboard {
+    padding: 50px 20px;
+    text-align: center;
+    background: #fff;
+}
+/* Cards */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin: 30px 0;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  width: 220px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card.blue {
+  border-left: 6px solid #007bff;
+}
+
+.card.green {
+  border-left: 6px solid #28a745;
+}
+
+.card.gray {
+  border-left: 6px solid #6c757d;
+}
+
+.card.legend {
+  border-left: 6px solid #ffc107;
+  text-align: left;
+}
+
+.card.legend p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+
+/* Charts */
+.charts {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.chart {
+    flex: 1 1 400px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.chart h4 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Charts berdampingan */
+.charts {
+  display: flex;              /* ubah jadi flex */
+  justify-content: center;    /* posisikan ke tengah */
+  align-items: flex-start;    /* atas sejajar */
+  gap: 20px;                  /* jarak antar chart */
+  margin: 20px auto;
+  flex-wrap: wrap;            /* biar responsif turun kalau layar kecil */
+}
+
+.chart {
+  flex: 1 1 400px;            /* default lebar chart */
+  max-width: 500px;           /* batas maksimal */
+  height: 350px;              /* tinggi chart */
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+  position: relative;         /* penting untuk Chart.js */
+}
+
+.chart canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+table th, table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    background-color: #1976d2;
+    color: #fff;
+    padding: 15px;
+}
